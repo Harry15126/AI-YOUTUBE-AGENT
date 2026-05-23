@@ -1,0 +1,28 @@
+# Virtual Environment
+AI-YouTube-Agent-Studio/backend/venv/
+backend/venv/
+venv/
+
+# Python Cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Node Modules & Build
+node_modules/
+AI-YouTube-Agent-Studio/frontend/node_modules/
+dist/
+AI-YouTube-Agent-Studio/frontend/dist/
+
+# Agent Outputs
+AI-YouTube-Agent-Studio/backend/outputs/
+backend/outputs/
+outputs/
+*.log
+
+# Environments
+.env
+.env.*
+.vscode/
+.idea/
